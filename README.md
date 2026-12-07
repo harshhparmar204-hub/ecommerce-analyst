@@ -14,6 +14,7 @@ A beginner-friendly ecommerce analysis project using Python, pandas, SQLite, and
 - `data/raw/orders.csv` — sample order-line dataset
 - `data/processed/` — cleaned data and SQLite database
 - `src/` — Python analysis scripts
+- `dashboard.py` — interactive Streamlit dashboard
 - `sql/analysis.sql` — product revenue query
 - `reports/` — generated CSV reports and charts
 
@@ -35,6 +36,7 @@ Run the analysis and generate reports:
 .\.venv\Scripts\python.exe src\customer_analysis.py
 .\.venv\Scripts\python.exe src\run_sql.py
 .\.venv\Scripts\python.exe src\make_chart.py
+streamlit run dashboard.py
 ```
 
 The SQL runner loads the CSV into `data/processed/orders.db`, then runs `sql/analysis.sql`.
@@ -68,3 +70,5 @@ Each row is one product line within an order. Line revenue is `quantity * unit_p
 - Test a campaign to encourage one-time customers to place another order.
 - Review inventory and promotion plans for products with high revenue, such as Desk Lamp.
 - Validate these ideas with a larger, real-world dataset before making business decisions.
+
+
